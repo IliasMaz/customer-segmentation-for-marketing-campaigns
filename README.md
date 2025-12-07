@@ -4,20 +4,6 @@ A data-driven customer segmentation project using clustering techniques to ident
 
 ---
 
-## 📋 Table of Contents
-
-- [Overview](#overview)
-- [Dataset](#dataset)
-- [Features Engineering](#features-engineering)
-- [Methodology](#methodology)
-- [Results](#results)
-- [Installation](#installation)
-- [Usage](#usage)
-- [Key Insights](#key-insights)
-- [Technologies](#technologies)
-
----
-
 ## 🎯 Overview
 
 This project segments customers into meaningful groups based on purchasing behavior, demographics, and campaign response patterns. By applying unsupervised learning techniques (PCA + Agglomerative Clustering), we uncover four distinct customer clusters and provide actionable marketing recommendations for each.
